@@ -1,6 +1,8 @@
 {
-    "date": "2026-12-01",
-    "signal_count": 0,
+    "date": "2026-12-02",
+    "signal_count": 1,
     "summary_sent": true,
-    "alerted": []
+    "alerted": [
+        "MSFT"
+    ]
 }
