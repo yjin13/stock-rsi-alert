@@ -1,8 +1,10 @@
 {
-    "date": "2026-12-02",
-    "signal_count": 1,
+    "date": "2026-12-03",
+    "signal_count": 3,
     "summary_sent": true,
     "alerted": [
-        "MSFT"
+        "CONL",
+        "MSFT",
+        "MSTR"
     ]
 }
