@@ -1,9 +1,8 @@
 {
-    "date": "2026-12-04",
-    "signal_count": 2,
+    "date": "2026-12-07",
+    "signal_count": 1,
     "summary_sent": true,
     "alerted": [
-        "003520",
-        "091440"
+        "373200"
     ]
 }
