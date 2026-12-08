@@ -1,11 +1,10 @@
 {
-    "date": "2026-12-04",
-    "signal_count": 4,
+    "date": "2026-12-07",
+    "signal_count": 3,
     "summary_sent": true,
     "alerted": [
-        "CONL",
+        "NVDL",
         "MSFT",
-        "COIN",
         "MSTR"
     ]
 }
