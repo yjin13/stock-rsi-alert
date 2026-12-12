@@ -1,12 +1,12 @@
 {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "signal_count": 5,
     "summary_sent": true,
     "alerted": [
-        "NVDL",
-        "ADBE",
+        "MSTR",
         "JPM",
-        "UPRO",
-        "NVDA"
+        "SCHD",
+        "MSFT",
+        "COST"
     ]
 }
