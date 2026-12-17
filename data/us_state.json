@@ -1,22 +1,20 @@
 {
-    "date": "2026-12-15",
-    "signal_count": 15,
+    "date": "2026-12-16",
+    "signal_count": 13,
     "summary_sent": true,
     "alerted": [
-        "SPY",
         "DIA",
         "UPRO",
+        "CONL",
         "NVDL",
         "SCHD",
         "AAPL",
         "NVDA",
         "MSFT",
+        "COIN",
         "MSTR",
         "JPM",
-        "BRK-B",
         "WMT",
-        "COST",
-        "GOOGL",
-        "ADBE"
+        "COST"
     ]
 }
