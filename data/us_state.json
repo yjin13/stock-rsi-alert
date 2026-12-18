@@ -1,19 +1,8 @@
 {
-    "date": "2026-12-16",
-    "signal_count": 13,
+    "date": "2026-12-17",
+    "signal_count": 2,
     "summary_sent": true,
     "alerted": [
-        "DIA",
-        "UPRO",
-        "CONL",
-        "NVDL",
-        "SCHD",
-        "AAPL",
-        "NVDA",
-        "MSFT",
-        "COIN",
-        "MSTR",
-        "JPM",
         "WMT",
         "COST"
     ]
