@@ -1,9 +1,8 @@
 {
-    "date": "2026-12-17",
-    "signal_count": 2,
+    "date": "2026-12-18",
+    "signal_count": 1,
     "summary_sent": true,
     "alerted": [
-        "WMT",
-        "COST"
+        "LLY"
     ]
 }
