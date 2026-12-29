@@ -1,6 +1,13 @@
 {
-    "date": "2026-12-28",
-    "signal_count": 0,
-    "summary_sent": true,
-    "alerted": []
+    "date": "2026-12-29",
+    "signal_count": 6,
+    "summary_sent": false,
+    "alerted": [
+        "088980",
+        "034830",
+        "307870",
+        "393890",
+        "138360",
+        "090430"
+    ]
 }
