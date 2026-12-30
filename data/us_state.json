@@ -1,6 +1,8 @@
 {
-    "date": "2026-12-28",
-    "signal_count": 0,
+    "date": "2026-12-29",
+    "signal_count": 1,
     "summary_sent": true,
-    "alerted": []
+    "alerted": [
+        "TMF"
+    ]
 }
